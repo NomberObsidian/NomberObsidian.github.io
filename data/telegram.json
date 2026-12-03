@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02T18:12:04Z",
+  "updated": "2026-12-03T19:58:23Z",
   "channel": {
     "name": "Nomber | Obsidian Plugins & More",
     "username": "NomberObsidian",
     "url": "https://t.me/NomberObsidian",
     "description_html": "A collection of Obsidian plugins, tools, customizations and experiments developed by NOMBER.<br><br>Building useful things to make your knowledge management workflow better, one project at a time.",
     "avatar": "data/media/avatar.jpg",
-    "subscribers": "9"
+    "subscribers": "10"
   },
   "posts": [
     {
       "id": 10,
       "url": "https://t.me/NomberObsidian/10",
       "date": "2026-11-26T09:16:10+00:00",
-      "views": "8",
+      "views": "9",
       "text_html": "<b>ObsiGama v1.1.0 - Small update, big progress!</b> 🎮<br>⠀<br><blockquote>My little gaming universe inside Obsidian keeps growing!</blockquote><br>⠀<br>⭐️ <b>Game reviews are here!</b><br>You can now share your thoughts, leave a like or dislike, and explore other players' profiles.<br>⠀<br>- A new notification system keeps you updated on friend requests and unlocked badges. 🔔<br>⠀<br>- Game icons, improved library controls, easier installation, and a refresh button make the hub more convenient. 🕹<br>⠀<br>🛠 I've also polished the login experience, fixed a few bugs, and improved profile settings.<br>⠀<br>Nothing revolutionary this time, just making ObsiGama better with every update. More to come! 💜<br>⠀<br>🔗 <a href=\"https://github.com/NOMBER/ObsiGama/releases/tag/1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#ObsiGama@NomberObsidian  | #Obsidian",
       "photos": [
         "data/media/10-p0.jpg"
@@ -26,7 +26,7 @@
       "id": 9,
       "url": "https://t.me/NomberObsidian/9",
       "date": "2026-11-25T18:40:13+00:00",
-      "views": "8",
+      "views": "9",
       "text_html": "<blockquote><b>Mini Old Games v1.2.0 is getting a little upgrade! </b><b>🕹</b></blockquote><br>⠀<br>Ever opened Sudoku and wondered how to play? 😁<br>⠀<br>I'm adding a handy \"<b>?\" button</b> to all 12 mini-games! Each guide explains the objective, controls, and rules, so you can jump right into any game.<br>⠀<br>👾 The guides work in popups, tabs, and ObsiGama, with mobile-friendly controls. Your game automatically pauses while you're reading!<br>⠀⠀<br>🔗 <a href=\"https://github.com/NOMBER/Mini-Old-Games/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#MiniGames@NomberObsidian | #Obsidian",
       "photos": [],
       "videos": [],
@@ -37,7 +37,7 @@
       "id": 8,
       "url": "https://t.me/NomberObsidian/8",
       "date": "2026-11-25T16:13:26+00:00",
-      "views": "7",
+      "views": "8",
       "text_html": "<blockquote><b>HELLVAULT v1.2.0 is officially live!</b> <b>🔫</b></blockquote><br>I've just released another update to my Doom-like FPS inside Obsidian!<br><br>🎧 + 3 original synthesized soundtracks, one for each game mode, with separate music and SFX controls.<br><br>💀 New kill feed with ObsiGama nicknames and a history of your last 1,000 kills. You can even open the notes linked to defeated enemies!<br><br>📁 Smarter note indexing with folder inclusion/exclusion settings, plus more precise volume and mouse sensitivity controls.<br><br>Your notes have never been this dangerous. 👾<br><br>🔗 <a href=\"https://github.com/NOMBER/HELLVAULT/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#HellVault@NomberObsidian | #Obsidian",
       "photos": [],
       "videos": [],
