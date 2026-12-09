@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:44:46Z",
+  "updated": "2026-12-09T18:52:12Z",
   "channel": {
     "name": "Nomber | Obsidian Plugins & More",
     "username": "NomberObsidian",
@@ -10,10 +10,23 @@
   },
   "posts": [
     {
+      "id": 11,
+      "url": "https://t.me/NomberObsidian/11",
+      "date": "2026-12-09T14:46:58+00:00",
+      "views": "3",
+      "text_html": "<b>📅</b><b>💜</b><b> NF-Calendar 1.2.0 is here!!!<br></b><br><blockquote><b>Introducing Photo Memories!</b></blockquote><br>I'm excited to share one of the biggest updates to NF-Calendar yet! Your daily notes can now become a visual timeline of your memories, right inside Obsidian.<br><br><b>What's new in 1.2.0?</b> 👾<br><br>📰 <b>Full Calendar View</b> - Explore your notes in a beautiful, full-size monthly calendar with photos displayed directly on each day.<br><br>🐈 <b>Day Galleries</b> - Have multiple photos in one daily note? Browse them in a dedicated gallery with thumbnails and navigation controls.<br><br>📌 <b>Custom Day Covers</b> - Choose which photo represents a particular day, or let NF-Calendar select one automatically.<br><br>🌕 <b>Adjustable Dimming</b> - Control how much the days outside your selected month are dimmed, keeping the focus exactly where you want it.<br><br>⭐ <b>And more</b> - Improved navigation, responsive layouts, lazy-loaded images, and support for both light and dark themes.<br><br>All your photos stay in your Obsidian vault. No external services, no separate photo library.<br><br>I've wanted to make daily notes feel more like a personal collection of memories, and this update brings that idea a lot closer to reality.<br><br><b>NF-Calendar 1.2.0 is available now!</b> <i><b>🎉</b></i><br><br>😺 <a href=\"https://github.com/NOMBER/NF-Calendar/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>Enjoy the update! 💜<br><br>#Obsidian #NFCalendar@NomberObsidian",
+      "photos": [
+        "data/media/11-p0.jpg"
+      ],
+      "videos": [],
+      "document": "",
+      "type": "photo"
+    },
+    {
       "id": 10,
       "url": "https://t.me/NomberObsidian/10",
       "date": "2026-11-26T09:16:10+00:00",
-      "views": "13",
+      "views": "15",
       "text_html": "<b>ObsiGama v1.1.0 - Small update, big progress!</b> 🎮<br>⠀<br><blockquote>My little gaming universe inside Obsidian keeps growing!</blockquote><br>⠀<br>⭐️ <b>Game reviews are here!</b><br>You can now share your thoughts, leave a like or dislike, and explore other players' profiles.<br>⠀<br>- A new notification system keeps you updated on friend requests and unlocked badges. 🔔<br>⠀<br>- Game icons, improved library controls, easier installation, and a refresh button make the hub more convenient. 🕹<br>⠀<br>🛠 I've also polished the login experience, fixed a few bugs, and improved profile settings.<br>⠀<br>Nothing revolutionary this time, just making ObsiGama better with every update. More to come! 💜<br>⠀<br>🔗 <a href=\"https://github.com/NOMBER/ObsiGama/releases/tag/1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#ObsiGama@NomberObsidian  | #Obsidian",
       "photos": [
         "data/media/10-p0.jpg"
@@ -87,8 +100,8 @@
       "id": 4,
       "url": "https://t.me/NomberObsidian/4",
       "date": "2026-11-13T16:30:01+00:00",
-      "views": "12",
-      "text_html": "✅ <b>NF-Calendar Is Now Available!</b>!<br><br>I'm pleased to announce the first public release of NF-Calendar, an independent plugin for Obsidian designed to make managing daily notes more flexible and automated, completely eliminating any routine involved in their creation.<br><br>Going beyond the traditional calendar, NF-Calendar offers smart template rules, highlighting of specific important days right on the calendar, automatic note creation, activity statistics, and everything you've been missing in all the currently popular calendar plugins.<br><br>Whether you're organizing daily tasks, managing projects, or creating your own workflows for note-taking, NF-Calendar gives you complete control over how your daily notes are created and organized.<br><br>Everything you might need to work with them is included in this plugin. It replaces a whole series of existing plugins and implements features that are currently unavailable among community plugins.<br><br>This is just the beginning, and I'm looking forward to the project’s future development!<br><br>🗿 Try NF-Calendar: <a href=\"https://community.obsidian.md/plugins/nf-calendar\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian.md</a> | 🌐 <a href=\"https://github.com/NOMBER/NF-Calendar\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository</a><br><br>/ <code>obsidian://show-plugin?id=nf-calendar</code><br><br>#Obsidian | #SecondBrain",
+      "views": "13",
+      "text_html": "✅ <b>NF-Calendar Is Now Available!</b>!<br><br>I'm pleased to announce the first public release of NF-Calendar, an independent plugin for Obsidian designed to make managing daily notes more flexible and automated, completely eliminating any routine involved in their creation.<br><br>Going beyond the traditional calendar, NF-Calendar offers smart template rules, highlighting of specific important days right on the calendar, automatic note creation, activity statistics, and everything you've been missing in all the currently popular calendar plugins.<br><br>Whether you're organizing daily tasks, managing projects, or creating your own workflows for note-taking, NF-Calendar gives you complete control over how your daily notes are created and organized.<br><br>Everything you might need to work with them is included in this plugin. It replaces a whole series of existing plugins and implements features that are currently unavailable among community plugins.<br><br>This is just the beginning, and I'm looking forward to the project’s future development!<br><br>🗿 Try NF-Calendar: <a href=\"https://community.obsidian.md/plugins/nf-calendar\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian.md</a> | 🌐 <a href=\"https://github.com/NOMBER/NF-Calendar\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository</a><br><br>/ <code>obsidian://show-plugin?id=nf-calendar</code><br><br>#Obsidian | #SecondBrain<br>— #NFCalendar@NomberObsidian",
       "photos": [
         "data/media/4-p0.jpg"
       ],
