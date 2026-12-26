@@ -297,7 +297,7 @@ img{max-width:100%;display:block}
 .games-hero h1{font-size:clamp(27px,3.5vw,38px);font-weight:900;letter-spacing:.08em;line-height:1;margin:.06em 0 .1em;background:linear-gradient(180deg,#fff 20%,#c5b4f0);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(167,123,255,.3)}
 .games-lead{color:#c4c9da;font-size:clamp(13.5px,1.35vw,15.5px);max-width:none;margin:0 auto;line-height:1.5}
 @media (min-width:761px){.games-lead{white-space:nowrap}}
-.games-wrap{position:relative;z-index:2;width:min(1280px,calc(100% - 48px));margin:0 auto;padding:6px 0 50px}
+.games-wrap{position:relative;z-index:2;width:min(1280px,calc(100% - 48px));margin:0 auto;padding:90px 0 50px}
 @media (min-width:1360px){.games-wrap{margin-left:max(24px,calc(50% - 672px));margin-right:auto}}
 .games-layout{display:grid;grid-template-columns:minmax(0,53fr) minmax(0,47fr);gap:clamp(18px,2vw,28px);align-items:start}
 .platform-slot,.games-side{min-width:0}
