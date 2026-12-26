@@ -292,15 +292,17 @@ img{max-width:100%;display:block}
 .games-teaser:hover .games-teaser-go{transform:translateX(3px)}
 
 /* games page */
-.games-hero{position:relative;z-index:2;padding:106px 24px 4px;display:flex;justify-content:center;text-align:center}
+.games-hero{position:relative;z-index:2;padding:78px 24px 2px;display:flex;justify-content:center;text-align:center}
 .games-hero-inner{width:min(980px,100%)}
-.games-hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:900;letter-spacing:.08em;line-height:1;margin:.1em 0 .16em;background:linear-gradient(180deg,#fff 20%,#c5b4f0);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(167,123,255,.3)}
-.games-lead{color:#c4c9da;font-size:clamp(14px,1.5vw,16.5px);max-width:36em;margin:0 auto;line-height:1.5}
-.games-wrap{position:relative;z-index:2;width:min(1280px,calc(100% - 48px));margin:0 auto;padding:16px 0 64px}
-.games-layout{display:grid;grid-template-columns:minmax(0,57fr) minmax(0,43fr);gap:clamp(20px,2.4vw,34px);align-items:start}
+.games-hero h1{font-size:clamp(27px,3.5vw,38px);font-weight:900;letter-spacing:.08em;line-height:1;margin:.06em 0 .1em;background:linear-gradient(180deg,#fff 20%,#c5b4f0);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(167,123,255,.3)}
+.games-lead{color:#c4c9da;font-size:clamp(13.5px,1.35vw,15.5px);max-width:none;margin:0 auto;line-height:1.5}
+@media (min-width:761px){.games-lead{white-space:nowrap}}
+.games-wrap{position:relative;z-index:2;width:min(1280px,calc(100% - 48px));margin:0 auto;padding:6px 0 50px}
+@media (min-width:1360px){.games-wrap{margin-left:max(24px,calc(50% - 672px));margin-right:auto}}
+.games-layout{display:grid;grid-template-columns:minmax(0,53fr) minmax(0,47fr);gap:clamp(18px,2vw,28px);align-items:start}
 .platform-slot,.games-side{min-width:0}
-.games-list-head{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--line)}
-.games-list-title{font-size:clamp(19px,2vw,24px);letter-spacing:.04em;margin:0;text-align:left;font-weight:800;line-height:1.2}
+.games-list-head{padding-bottom:9px;margin-bottom:11px;border-bottom:1px solid var(--line)}
+.games-list-title{font-size:clamp(19px,2vw,23px);letter-spacing:.04em;margin:0;text-align:left;font-weight:800;line-height:1.2}
 .games-list-lead{text-align:left;color:var(--mut);font-size:12.5px;margin:5px 0 0;max-width:none;line-height:1.45}
 
 /* ObsiGama platform hero on /games */
@@ -310,18 +312,26 @@ img{max-width:100%;display:block}
 .platform-cover{position:relative;display:block;background:#0a0c14}
 .platform-cover img{width:100%;height:auto;object-fit:contain;display:block}
 .platform-cover::after{content:"";position:absolute;inset:auto 0 0;height:20%;background:linear-gradient(transparent,rgba(12,10,24,.72));pointer-events:none}
-.platform-body{padding:15px 22px 19px}
+.platform-body{display:grid;grid-template-columns:1fr;gap:0;padding:9px 15px 11px}
+.platform-main,.platform-side{min-width:0}
 .platform-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.platform-badge{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#12081c;background:linear-gradient(135deg,#f0e6ff,#a77bff 70%,#7c5cff);padding:4px 10px;border-radius:999px;box-shadow:0 0 18px -4px var(--acc)}
-.platform-body h2{font-size:clamp(26px,3vw,36px);letter-spacing:.01em;line-height:1.08;margin:9px 0 0;background:linear-gradient(180deg,#fff 20%,#c5b4f0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.platform-aka{font-size:12px;color:var(--mut);margin-top:4px}
-.platform-tagline{font-size:clamp(14px,1.4vw,16.5px);color:var(--cy);font-weight:600;margin-top:5px;letter-spacing:.01em}
-.platform-desc{font-size:14px;color:#d0d4e2;line-height:1.55;margin-top:8px;max-width:52em}
-.platform-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px;list-style:none}
-.platform-chips li{font-family:var(--mono);font-size:11px;letter-spacing:.03em;padding:4px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 42%,var(--line));background:color-mix(in srgb,var(--acc) 14%,transparent);color:#efe6ff}
-.platform-note{font-size:12.5px;color:var(--mut);margin-top:10px;line-height:1.45}
-.platform-card .links{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
-.platform-card .btn{font-size:13px;padding:7px 12px}
+.platform-badge{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#12081c;background:linear-gradient(135deg,#f0e6ff,#a77bff 70%,#7c5cff);padding:3px 8px;border-radius:999px;box-shadow:0 0 18px -4px var(--acc)}
+.platform-body h2{font-size:clamp(21px,2.1vw,27px);letter-spacing:.01em;line-height:1.05;margin:4px 0 0;background:linear-gradient(180deg,#fff 20%,#c5b4f0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.platform-aka{font-size:10.5px;color:var(--mut);margin-top:1.5px}
+.platform-tagline{font-size:clamp(12.5px,1.2vw,14.5px);color:var(--cy);font-weight:600;margin-top:1.5px;letter-spacing:.01em}
+.platform-desc{font-size:12px;color:#d0d4e2;line-height:1.42;margin-top:4px;max-width:52em}
+.platform-chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:7px;list-style:none}
+.platform-chips li{font-family:var(--mono);font-size:10px;letter-spacing:.03em;padding:2px 7px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 42%,var(--line));background:color-mix(in srgb,var(--acc) 14%,transparent);color:#efe6ff}
+.platform-note{font-size:11.5px;color:var(--mut);margin-top:7px;line-height:1.4}
+.platform-card .links{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.platform-card .btn{font-size:12px;padding:5px 9px}
+@media (min-width:1180px){
+  .platform-body{grid-template-columns:minmax(0,1.28fr) minmax(0,.82fr);column-gap:18px;padding:9px 15px 11px;align-items:start}
+  .platform-side{display:flex;flex-direction:column;align-items:flex-start;padding-left:14px;border-left:1px solid color-mix(in srgb,var(--acc) 22%,var(--line))}
+  .platform-side .platform-chips{margin-top:0}
+  .platform-side .platform-note{margin-top:7px}
+  .platform-side .links{margin-top:9px}
+}
 
 /* Available Games cards */
 .games-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:none;margin:0;align-items:stretch}
@@ -346,19 +356,19 @@ img{max-width:100%;display:block}
   .games-side{max-width:780px;width:100%;margin:0 auto}
 }
 @media (max-width:640px){
-  .games-hero{padding:98px 16px 2px}
-  .games-wrap{width:calc(100% - 24px);padding:12px 0 54px}
-  .games-layout{gap:20px}
-  .platform-body{padding:12px 13px 14px}
-  .platform-body h2{font-size:23px;margin-top:7px}
-  .platform-aka{font-size:11px}
-  .platform-tagline{font-size:13.5px;margin-top:4px}
-  .platform-desc{font-size:12.5px;line-height:1.48;margin-top:6px}
-  .platform-chips{gap:3px;margin-top:8px}
+  .games-hero{padding:90px 16px 2px}
+  .games-wrap{width:calc(100% - 24px);padding:8px 0 50px}
+  .games-layout{gap:18px}
+  .platform-body{padding:11px 13px 13px}
+  .platform-body h2{font-size:21px;margin-top:5px}
+  .platform-aka{font-size:10.5px}
+  .platform-tagline{font-size:13px;margin-top:3px}
+  .platform-desc{font-size:12px;line-height:1.45;margin-top:5px}
+  .platform-chips{gap:3px;margin-top:7px}
   .platform-chips li{font-size:9.5px;padding:2px 6px}
-  .platform-note{font-size:11.5px;margin-top:7px;line-height:1.4}
-  .platform-card .links{gap:5px;margin-top:9px}
-  .platform-card .btn{font-size:11.5px;padding:5px 9px}
+  .platform-note{font-size:11px;margin-top:6px;line-height:1.4}
+  .platform-card .links{gap:5px;margin-top:8px}
+  .platform-card .btn{font-size:11.5px;padding:4px 8px}
   .games-list{grid-template-columns:1fr;gap:12px}
   .game-card-in{flex-direction:row;align-items:stretch}
   .game-cover{flex:0 0 33%;max-width:150px;align-self:flex-start}

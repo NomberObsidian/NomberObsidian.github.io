@@ -67,14 +67,18 @@
       <div class="platform-card-in">
         ${cover}
         <div class="platform-body">
-          <div class="platform-meta"><span class="platform-badge">${esc(tr(p.badge))}</span><span class="status">${esc(tr(p.status))}</span></div>
-          <h2>${esc(title)}</h2>
-          ${listed}
-          <p class="platform-tagline">${esc(tr(p.tagline))}</p>
-          <p class="platform-desc">${esc(tr(p.description))}</p>
-          ${chips ? `<ul class="platform-chips">${chips}</ul>` : ""}
-          ${note}
-          <div class="links">${links(p.links)}</div>
+          <div class="platform-main">
+            <div class="platform-meta"><span class="platform-badge">${esc(tr(p.badge))}</span><span class="status">${esc(tr(p.status))}</span></div>
+            <h2>${esc(title)}</h2>
+            ${listed}
+            <p class="platform-tagline">${esc(tr(p.tagline))}</p>
+            <p class="platform-desc">${esc(tr(p.description))}</p>
+          </div>
+          <div class="platform-side">
+            ${chips ? `<ul class="platform-chips">${chips}</ul>` : ""}
+            ${note}
+            <div class="links">${links(p.links)}</div>
+          </div>
         </div>
       </div>
     </article>`;
