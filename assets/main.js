@@ -42,11 +42,23 @@
     <span class="redact" style="width:92%"></span><span class="redact" style="width:74%"></span><span class="redact" style="width:40%"></span>
     <span class="stamp">${esc(T("secret.stamp"))}</span><div class="denied">${esc(T("secret.denied"))}</div></div></article>`;
 
+  const devCard = p => {
+    const status = p.status ? `<span class="status">${esc(tr(p.status))}</span>` : "";
+    const img = p.image
+      ? `<span class="dev-logo"><img src="${esc(p.image)}" alt="" width="64" height="64" loading="lazy"></span>`
+      : "";
+    return `<article class="dev-card reveal" id="${esc(p.id)}" style="--acc:${esc(p.accent || "#a77bff")}">
+      <div class="dev-card-in">${img}<div class="dev-main"><div class="dev-top"><h3>${esc(tr(p.title))}</h3>${status}</div><p class="dev-desc">${esc(tr(p.description))}</p></div></div>
+    </article>`;
+  };
+
   const render = () => {
     const list = $("#plugin-list");
     if (list) {
       list.innerHTML = (D.plugins || []).map(p => p.redacted ? secretCard() : card(p, "featured")).join("");
     }
+    const devList = $("#dev-list");
+    if (devList) devList.innerHTML = (D.inDevelopment || []).map(devCard).join("");
     window.applyI18n && window.applyI18n(lang);
     document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
   };

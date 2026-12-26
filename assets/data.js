@@ -113,5 +113,29 @@ window.NOMBER_OBSIDIAN = {
         { label: "GitHub", url: "https://github.com/NOMBER/HELLVAULT", icon: "gh" }
       ]
     }
+  ],
+  inDevelopment: [
+    {
+      id: "nf-obseasons",
+      title: "NF-ObSeasons",
+      status: { ru: "В разработке", en: "In development" },
+      description: {
+        ru: "Оживите своё пространство Obsidian с помощью сезонной атмосферы, анимированных питомцев и интерактивных элементов.",
+        en: "Bring your Obsidian vault to life with seasonal atmospheres, animated companions, and interactive details."
+      },
+      image: "assets/nf-obseasons.svg",
+      accent: "#7fd0ff"
+    },
+    {
+      id: "nf-projecthub",
+      title: "NF-ProjectHub",
+      status: { ru: "В разработке", en: "In development" },
+      description: {
+        ru: "Единое рабочее пространство для организации, отслеживания и управления проектами непосредственно внутри Obsidian.",
+        en: "A centralized workspace for organizing, tracking, and managing projects directly inside Obsidian."
+      },
+      image: "assets/nf-projecthub.svg",
+      accent: "#a77bff"
+    }
   ]
 };
