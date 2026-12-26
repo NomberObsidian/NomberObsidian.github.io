@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=13">
-<script src="../assets/i18n.js?v=13"></script>
+<link rel="stylesheet" href="../assets/style.css?v=16">
+<script src="../assets/i18n.js?v=16"></script>
 </head>
 <body>
 <a class="skip" href="#obsigama" data-i18n="games.skip">Перейти к ObsiGama</a>
@@ -37,6 +37,7 @@
   <a class="brand" href="/" aria-label="NomberObsidian — наверх" data-i18n-attr="aria-label:a.top"><img src="../assets/favicon.svg" alt="" width="28" height="28"><span>Nomber<b>Obsidian</b></span></a>
   <nav aria-label="Разделы" data-i18n-attr="aria-label:a.sections">
     <a href="/#plugins" data-i18n="nav.plugins">Плагины</a>
+    <a href="/#dev" data-i18n="nav.dev">Разработка</a>
     <a href="/#contact" data-i18n="nav.contact">Связь</a>
   </nav>
   <a class="nav-games on" href="/games" data-i18n-attr="aria-label:nav.games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 6.5h9.6A5.3 5.3 0 0 1 22 11.7v2.1a5.3 5.3 0 0 1-5.2 5.2H7.2A5.3 5.3 0 0 1 2 13.8v-2.1A5.3 5.3 0 0 1 7.2 6.5zm1.6 3.3H7.2v1.6H5.6v1.6h1.6v1.6h1.6v-1.6h1.6v-1.6H8.8zm6.3 1.1a1.15 1.15 0 1 0 .1 2.3 1.15 1.15 0 0 0-.1-2.3zm2.5 2.2a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/></svg><span data-i18n="nav.games">Игры</span></a>
@@ -55,10 +56,16 @@
   </section>
 
   <div class="games-wrap" id="games">
-    <div id="platform-slot"></div>
-    <h2 class="games-list-title" data-i18n="games.list.t">Игры</h2>
-    <p class="games-list-lead" data-i18n="games.list.sub">Mini Old Games и HELLVAULT подключаются к ObsiGama: результаты можно синхронизировать с профилем и таблицами лидеров.</p>
-    <div class="games-list" id="game-list"></div>
+    <div class="games-layout">
+      <div id="platform-slot" class="platform-slot"></div>
+      <section class="games-side" aria-labelledby="games-list-title">
+        <header class="games-list-head">
+          <h2 class="games-list-title" id="games-list-title" data-i18n="games.list.t">Доступные игры</h2>
+          <p class="games-list-lead" data-i18n="games.list.sub">Mini Old Games и HELLVAULT подключаются к ObsiGama: результаты можно синхронизировать с профилем и таблицами лидеров.</p>
+        </header>
+        <div class="games-list" id="game-list"></div>
+      </section>
+    </div>
   </div>
 </main>
 
@@ -87,7 +94,7 @@
   <p class="hub">© <span id="y">2026</span> NOMBER · <a href="https://nomberprojects.github.io/">nomberprojects.github.io</a></p>
 </footer>
 
-<script src="../assets/data.js?v=13"></script>
-<script src="../assets/games.js?v=13"></script>
+<script src="../assets/data.js?v=16"></script>
+<script src="../assets/games.js?v=16"></script>
 </body>
 </html>
