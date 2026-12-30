@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:37:12Z",
+  "updated": "2026-12-30T01:18:39Z",
   "channel": {
     "name": "Nomber | Obsidian Plugins & More",
     "username": "NomberObsidian",
@@ -10,10 +10,36 @@
   },
   "posts": [
     {
+      "id": 13,
+      "url": "https://t.me/NomberObsidian/13",
+      "date": "2026-12-29T22:47:42+00:00",
+      "views": "1",
+      "text_html": "<blockquote><b>🎮</b><b> ObsiGama 2.0.0 - A whole new gaming experience inside Obsidian!</b></blockquote><br><br>My little gaming universe has grown into something much bigger. After weeks of development, testing and improvements, I'm excited to finally share the biggest ObsiGama update yet!<br><br><blockquote>🎮 A completely redesigned gaming hub</blockquote><br>- New interface with dedicated navigation, redesigned library and catalog.<br>- Individual game pages and improved player profiles.<br>- Detailed game statistics, achievement descriptions and game showcases.<br>- Improved friends lists, badges and leaderboards.<br>- Easier game management and synchronization directly from the library.<br>- A dedicated news section.<br><br><blockquote>⭐️<b> A more reliable gaming ecosystem</b></blockquote><br>I've significantly improved account management, offline synchronization and progress protection. You now have more control over whether your existing local progress is imported into your online account.<br><br>The updated <a href=\"https://github.com/NOMBER/ObsiGama/tree/2.0.0/packages/sdk\" target=\"_blank\" rel=\"noopener noreferrer\">SDK 0.2.4</a> also lays the foundation for future games joining the ecosystem.<br><br>And that's not all! Both existing games have received major updates as well.<br><br>🔫<b> HELLVAULT 1.3.0</b><br>- Full kill history with daily grouping.<br>- Search, filters and history export.<br>- Improved game session tracking and recovery.<br>- More reliable synchronization with ObsiGama.<br><br>🕹 Mini Old Games 1.3.0<br>- Updated ObsiGama integration.<br>- Improved synchronization of scores and achievements.<br>- Better account isolation and offline progress handling.<br><br>Three releases, one growing gaming universe!<br><br><blockquote>You can find ObsiGama in the Obsidian Community Plugins directory under the name GAMA Hub.</blockquote><br><br><b>🔗</b><b> ObsiGama 2.0.0 - </b><a href=\"https://github.com/NOMBER/ObsiGama/releases/tag/2.0.0\" target=\"_blank\" rel=\"noopener noreferrer\"><b>release</b></a> / <a href=\"https://community.obsidian.md/plugins/obsigama\" target=\"_blank\" rel=\"noopener noreferrer\">obsidian.md</a><b><br><br></b><b>🔗</b><b> HELLVAULT 1.3.0 - </b><a href=\"https://github.com/NOMBER/HELLVAULT/releases/tag/1.3.0\" target=\"_blank\" rel=\"noopener noreferrer\"><b>release</b></a> / <a href=\"https://community.obsidian.md/plugins/vault-shards\" target=\"_blank\" rel=\"noopener noreferrer\">obsidian.md</a><b><br><br></b><b>🔗</b><b> Mini Old Games 1.3.0 - </b><a href=\"https://github.com/NOMBER/Mini-Old-Games/releases/tag/1.3.0\" target=\"_blank\" rel=\"noopener noreferrer\"><b>release</b></a> / <a href=\"https://community.obsidian.md/plugins/good-old-games\" target=\"_blank\" rel=\"noopener noreferrer\">obsidian.md</a><br><br>Thank you to everyone who has been exploring this little gaming universe with me. There's so much more I want to build!<br><br><b>See you in ObsiGama! </b><b>💜</b><br><br>#ObsiGama@NomberObsidian | #Obsidian",
+      "photos": [
+        "data/media/13-p0.jpg"
+      ],
+      "videos": [],
+      "document": "",
+      "type": "photo"
+    },
+    {
+      "id": 12,
+      "url": "https://t.me/NomberObsidian/12",
+      "date": "2026-12-29T22:28:33+00:00",
+      "views": "1",
+      "text_html": "<b>📅</b><b> NF-Calendar 1.3.6 is here!!!</b><br><br><b>Introducing Day Counters!</b> ⏳<br><br>Some dates are worth waiting for. Others are worth remembering forever.<br><br>With this new update, you can track both directly inside Obsidian!<br><br><b>What's new in 1.3.6? </b> 🎉🎉🎉<br><br>🎄 Countdowns - Count the days until holidays, birthdays, upcoming releases, personal goals, or any other important event.<br><br>🏆 Count Ups - Track how much time has passed since a meaningful moment, the beginning of a project, or a personal milestone.<br><br>🔄 Recurring Events - Set weekly, monthly, yearly, or custom intervals and let NF-Calendar automatically calculate the next occurrence.<br><br>📅 Calendar Integration - Display up to three counters in Auto mode or up to five above or below your calendar. Customize their appearance, colors, emojis, and time formats.<br><br>💎 Day Counters Manager - Create, edit, organize, archive, and assign events to calendar slots from a dedicated interface.<br><br>🔗 Linked Notes - Connect your counters to existing notes or daily entries, giving every meaningful date its own story.<br><br>👾 Local Backup &amp; Recovery - Keep a backup of your counters in a dedicated Markdown note, with restoration and undo functionality.<br><br>And more: a built-in emoji picker, improved settings navigation, flexible display options, and automatic event handling.<br><br>I've wanted to bring this functionality to my personal knowledge base for nearly three years. I even used separate mobile apps just to keep track of meaningful dates.<br><br>Now it's finally part of NF-Calendar, right inside my favorite Obsidian vault. 💜<br><br>Everything stays local. No external services or separate accounts required.<br><br>NF-Calendar 1.3.6 is available now! 📢<br><br>😺 <a href=\"https://github.com/NOMBER/NF-Calendar/releases/tag/1.3.6\" target=\"_blank\" rel=\"noopener noreferrer\">Release on GitHub</a> / Just update it in Obsidian<br><br><b>Enjoy the update, and Happy New Year! </b><b>🎄</b><br><br>#Obsidian #NFCalendar <a href=\"https://t.me/NomberObsidian\" target=\"_blank\" rel=\"noopener noreferrer\">@NomberObsidian</a>",
+      "photos": [
+        "data/media/12-p0.jpg"
+      ],
+      "videos": [],
+      "document": "",
+      "type": "photo"
+    },
+    {
       "id": 11,
       "url": "https://t.me/NomberObsidian/11",
       "date": "2026-12-09T14:46:58+00:00",
-      "views": "16",
+      "views": "17",
       "text_html": "<b>📅</b><b>💜</b><b> NF-Calendar 1.2.0 is here!!!<br></b><br><blockquote><b>Introducing Photo Memories!</b></blockquote><br>I'm excited to share one of the biggest updates to NF-Calendar yet! Your daily notes can now become a visual timeline of your memories, right inside Obsidian.<br><br><b>What's new in 1.2.0?</b> 👾<br><br>📰 <b>Full Calendar View</b> - Explore your notes in a beautiful, full-size monthly calendar with photos displayed directly on each day.<br><br>🐈 <b>Day Galleries</b> - Have multiple photos in one daily note? Browse them in a dedicated gallery with thumbnails and navigation controls.<br><br>📌 <b>Custom Day Covers</b> - Choose which photo represents a particular day, or let NF-Calendar select one automatically.<br><br>🌕 <b>Adjustable Dimming</b> - Control how much the days outside your selected month are dimmed, keeping the focus exactly where you want it.<br><br>⭐ <b>And more</b> - Improved navigation, responsive layouts, lazy-loaded images, and support for both light and dark themes.<br><br>All your photos stay in your Obsidian vault. No external services, no separate photo library.<br><br>I've wanted to make daily notes feel more like a personal collection of memories, and this update brings that idea a lot closer to reality.<br><br><b>NF-Calendar 1.2.0 is available now!</b> <i><b>🎉</b></i><br><br>😺 <a href=\"https://github.com/NOMBER/NF-Calendar/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>Enjoy the update! 💜<br><br>#Obsidian #NFCalendar@NomberObsidian",
       "photos": [
         "data/media/11-p0.jpg"
@@ -26,7 +52,7 @@
       "id": 10,
       "url": "https://t.me/NomberObsidian/10",
       "date": "2026-11-26T09:16:10+00:00",
-      "views": "25",
+      "views": "26",
       "text_html": "<b>ObsiGama v1.1.0 - Small update, big progress!</b> 🎮<br>⠀<br><blockquote>My little gaming universe inside Obsidian keeps growing!</blockquote><br>⠀<br>⭐️ <b>Game reviews are here!</b><br>You can now share your thoughts, leave a like or dislike, and explore other players' profiles.<br>⠀<br>- A new notification system keeps you updated on friend requests and unlocked badges. 🔔<br>⠀<br>- Game icons, improved library controls, easier installation, and a refresh button make the hub more convenient. 🕹<br>⠀<br>🛠 I've also polished the login experience, fixed a few bugs, and improved profile settings.<br>⠀<br>Nothing revolutionary this time, just making ObsiGama better with every update. More to come! 💜<br>⠀<br>🔗 <a href=\"https://github.com/NOMBER/ObsiGama/releases/tag/1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#ObsiGama@NomberObsidian  | #Obsidian",
       "photos": [
         "data/media/10-p0.jpg"
@@ -39,7 +65,7 @@
       "id": 9,
       "url": "https://t.me/NomberObsidian/9",
       "date": "2026-11-25T18:40:13+00:00",
-      "views": "20",
+      "views": "21",
       "text_html": "<blockquote><b>Mini Old Games v1.2.0 is getting a little upgrade! </b><b>🕹</b></blockquote><br>⠀<br>Ever opened Sudoku and wondered how to play? 😁<br>⠀<br>I'm adding a handy \"<b>?\" button</b> to all 12 mini-games! Each guide explains the objective, controls, and rules, so you can jump right into any game.<br>⠀<br>👾 The guides work in popups, tabs, and ObsiGama, with mobile-friendly controls. Your game automatically pauses while you're reading!<br>⠀⠀<br>🔗 <a href=\"https://github.com/NOMBER/Mini-Old-Games/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#MiniGames@NomberObsidian | #Obsidian",
       "photos": [],
       "videos": [],
@@ -50,7 +76,7 @@
       "id": 8,
       "url": "https://t.me/NomberObsidian/8",
       "date": "2026-11-25T16:13:26+00:00",
-      "views": "17",
+      "views": "18",
       "text_html": "<blockquote><b>HELLVAULT v1.2.0 is officially live!</b> <b>🔫</b></blockquote><br>I've just released another update to my Doom-like FPS inside Obsidian!<br><br>🎧 + 3 original synthesized soundtracks, one for each game mode, with separate music and SFX controls.<br><br>💀 New kill feed with ObsiGama nicknames and a history of your last 1,000 kills. You can even open the notes linked to defeated enemies!<br><br>📁 Smarter note indexing with folder inclusion/exclusion settings, plus more precise volume and mouse sensitivity controls.<br><br>Your notes have never been this dangerous. 👾<br><br>🔗 <a href=\"https://github.com/NOMBER/HELLVAULT/releases/tag/1.2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Release on github</a> / Just update it in Obsidian<br><br>#HellVault@NomberObsidian | #Obsidian",
       "photos": [],
       "videos": [],
@@ -61,7 +87,7 @@
       "id": 7,
       "url": "https://t.me/NomberObsidian/7",
       "date": "2026-11-21T15:39:58+00:00",
-      "views": "16",
+      "views": "17",
       "text_html": "🎮 <b>Introducing ObsiGama - a gaming universe inside Obsidian!</b><br><br>Who said Obsidian should only be about notes and productivity?<br><br>I've been working on something pretty ambitious: ObsiGama, my own social gaming platform built directly into Obsidian. Think of it as a miniature Steam, but right inside your vault!<br><br>Discover games, build your personal library, create a player profile, connect with friends, track your statistics, and collect achievements and badges. Leaderboards and more social features are also on the roadmap!<br><br><blockquote>And the best part? Two games already exist! 🎮</blockquote><br><br>🔫 HELLVAULT - a Doom-inspired FPS where your notes become monsters and your vault turns into a battlefield.<br><br>🕹 Mini Old Games - 12 classic mini-games, including Snake, Tetris, 2048, Minesweeper, Flappy Bird, Breakout, Pong, Whack-a-Mole, Memory, Space Invaders, Sudoku, Simon.<br><br>Both games work independently and offline. Connecting to ObsiGama is completely optional, allowing you to sync your progress, statistics, and achievements to your gaming profile.<br><b><br></b><b>💜</b><b> And this is only the beginning!</b><br><br>My vision is to build an entire gaming ecosystem where developers can publish their own games, players can discover new experiences, and the Obsidian community can connect through gaming.<br><br><blockquote>After all, who said a note-taking app couldn't have its own gaming universe?</blockquote><br><br> Explore the project: 💎 <a href=\"https://community.obsidian.md/plugins/obsigama\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian</a>.md | 😺 <a href=\"https://github.com/NOMBER/ObsiGama\" target=\"_blank\" rel=\"noopener noreferrer\">Github</a><br><br>#Obsidian | #Gaming | #SecondBrain<br>— #ObsiGama@NomberObsidian",
       "photos": [
         "data/media/7-p0.jpg"
@@ -74,7 +100,7 @@
       "id": 6,
       "url": "https://t.me/NomberObsidian/6",
       "date": "2026-11-20T20:52:58+00:00",
-      "views": "12",
+      "views": "13",
       "text_html": "<b>HELLVAULT is officially out! </b><b>🎮</b><b>💜</b><br><br>Who said Obsidian was only meant for taking notes?<br><br>My new open-source plugin turns your vault into a Doom-style FPS, where notes become monsters, broken links come alive, and a mysterious corruption threatens to erase everything!<br><br>Explore 5 unique zones, fight bosses, collect obsidian shards, and uncover hidden secrets. Choose between 3 game modes, wield 3 weapons, and unlock 21 achievements!<br><br>Play completely offline, with English and Russian support.<br><br>🗿 Download: <a href=\"https://community.obsidian.md/plugins/vault-shards\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian.md</a> | 🌐 <a href=\"https://github.com/NOMBER/HELLVAULT\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository</a><br><br>/ <code>obsidian://show-plugin?id=vault-shards</code><br><br>#Obsidian | #Gaming | #SecondBrain<br>— #HellVault@NomberObsidian",
       "photos": [
         "data/media/6-p0.jpg"
@@ -87,7 +113,7 @@
       "id": 5,
       "url": "https://t.me/NomberObsidian/5",
       "date": "2026-11-20T08:59:58+00:00",
-      "views": "12",
+      "views": "13",
       "text_html": "<b>Mini Old Games is officially out!</b> 🎮<br><br>Who said Obsidian has to be all about productivity?<br><br>My new plugin brings <b>12 classic mini-games</b> straight into your vault, including Snake, Tetris, 2048, Minesweeper, and more!<br><br>Play offline, choose your difficulty, track your stats, and unlock <b>67 achievements</b>. No ads, no accounts, just a little nostalgia whenever you need a break.<br><br>Available on desktop and mobile, with English and Russian support.<br><br>🗿 <b>Download:</b> <a href=\"https://community.obsidian.md/plugins/good-old-games\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian.md</a> | 🌐 <a href=\"https://github.com/NOMBER/Mini-Old-Games\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository</a><br><br>/ <code>obsidian://show-plugin?id=good-old-games</code><br><br>#Obsidian | #SecondBrain",
       "photos": [
         "data/media/5-p0.jpg"
@@ -100,7 +126,7 @@
       "id": 4,
       "url": "https://t.me/NomberObsidian/4",
       "date": "2026-11-13T16:30:01+00:00",
-      "views": "18",
+      "views": "19",
       "text_html": "✅ <b>NF-Calendar Is Now Available!</b>!<br><br>I'm pleased to announce the first public release of NF-Calendar, an independent plugin for Obsidian designed to make managing daily notes more flexible and automated, completely eliminating any routine involved in their creation.<br><br>Going beyond the traditional calendar, NF-Calendar offers smart template rules, highlighting of specific important days right on the calendar, automatic note creation, activity statistics, and everything you've been missing in all the currently popular calendar plugins.<br><br>Whether you're organizing daily tasks, managing projects, or creating your own workflows for note-taking, NF-Calendar gives you complete control over how your daily notes are created and organized.<br><br>Everything you might need to work with them is included in this plugin. It replaces a whole series of existing plugins and implements features that are currently unavailable among community plugins.<br><br>This is just the beginning, and I'm looking forward to the project’s future development!<br><br>🗿 Try NF-Calendar: <a href=\"https://community.obsidian.md/plugins/nf-calendar\" target=\"_blank\" rel=\"noopener noreferrer\">Obsidian.md</a> | 🌐 <a href=\"https://github.com/NOMBER/NF-Calendar\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository</a><br><br>/ <code>obsidian://show-plugin?id=nf-calendar</code><br><br>#Obsidian | #SecondBrain<br>— #NFCalendar@NomberObsidian",
       "photos": [
         "data/media/4-p0.jpg"
